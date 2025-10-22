@@ -1,9 +1,10 @@
 import React, { use } from 'react';
 import { AuthContext } from './AuthProvider';
-import { Navigate } from 'react-router';
+import { Navigate, useLocation } from 'react-router';
 
 const PrivateRoute = ({ children }) => {
     const { user, loading } = use(AuthContext)
+    const location = useLocation();
     // console.log(user, user);
     if (loading) {
         return <div className="flex items-center justify-center min-h-screen w-full">
@@ -15,9 +16,10 @@ const PrivateRoute = ({ children }) => {
     if (user && user?.email) {
         return children;
     }
+    // else navigate login
     return <Navigate to='/login'></Navigate>
 
-    // else navigate login
+    
 };
 
 export default PrivateRoute;

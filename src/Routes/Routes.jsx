@@ -27,15 +27,14 @@ export const router = createBrowserRouter([
         Component: AllApps
       },
       {
-        path: 'installed',
+        path: '/installed',
+        element: <PrivateRoute> <InstalledApps></InstalledApps> </PrivateRoute>,
         loader: () => fetch('/appsData.json'),
-        Component: InstalledApps
+        // Component: InstalledApps
       },
       {
         path: '/appDetails/:id',
-        element: <PrivateRoute>
-          <AppDetails></AppDetails>
-        </PrivateRoute>,
+        element: <PrivateRoute> <AppDetails></AppDetails> </PrivateRoute>,
         // Component: AppDetails,
         loader: () => fetch('/appsData.json')
         

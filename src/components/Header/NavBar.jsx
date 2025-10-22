@@ -25,7 +25,7 @@ const NavBar = () => {
 
     const links = <>
         <Link to='/'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] active:bg-green-500 active:font-bold'>Home</li></Link>
-        <Link to='/apps'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Apps</li></Link>
+        <Link to='/apps'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Games</li></Link>
         <Link to='installed'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
     </>
     return (
