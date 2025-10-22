@@ -13,9 +13,12 @@ const NavBar = () => {
         logout().then(() => {
             toast('Logged out successfully!')
             // Sign-out successful.
-        }).catch((error) => {
-            // An error happened.
-        });
+        }).catch(error => {
+                console.log(error);
+                alert(error.message)
+                // setError(error.message)
+
+            })
 
     }
 

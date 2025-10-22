@@ -37,6 +37,7 @@ const AuthProvider = ({children}) => {
             setUser,
             createUser,
             logout, 
+            loginUser,
         }
     return <AuthContext value={authData}>{children}</AuthContext> ;
 
