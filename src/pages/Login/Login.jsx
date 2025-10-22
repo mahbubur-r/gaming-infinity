@@ -1,11 +1,15 @@
 import React, { use } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { toast } from 'react-toastify';
 import { AuthContext } from '../../provider/AuthProvider';
 
 const Login = () => {
 
     const {loginUser} = use(AuthContext)
+    const location = useLocation();
+    console.log(location);
+    const navigate = useNavigate();
+    
 
     const handleLogin = (e) => {
         e.preventDefault();
@@ -17,6 +21,7 @@ const Login = () => {
             .then(result =>{
                 const user = result.user
                 console.log(user);
+                navigate(`${location.state ? location.state : '/'}`)
                 toast('Login Successfully!')
             })
             .catch(error =>{

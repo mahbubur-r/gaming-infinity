@@ -5,6 +5,8 @@ import { Navigate, useLocation } from 'react-router';
 const PrivateRoute = ({ children }) => {
     const { user, loading } = use(AuthContext)
     const location = useLocation();
+    console.log(location);
+    
     // console.log(user, user);
     if (loading) {
         return <div className="flex items-center justify-center min-h-screen w-full">
@@ -17,7 +19,7 @@ const PrivateRoute = ({ children }) => {
         return children;
     }
     // else navigate login
-    return <Navigate to='/login'></Navigate>
+    return <Navigate state={location.pathname} to='/login'></Navigate>
 
     
 };
