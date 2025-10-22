@@ -11,7 +11,7 @@ const Home = () => {
     
     return (
         <div>
-            <title>Apps Shop-Home</title>
+            <title>Your Games-Home</title>
             <Banner></Banner>
             <OurApps appsData={appsData}></OurApps>
         </div>

@@ -1,0 +1,90 @@
+import React, { use } from 'react';
+import { Link } from 'react-router';
+import { AuthContext } from '../../provider/AuthProvider';
+
+const Register = () => { 
+    const { createUser, setUser } = use(AuthContext)
+    const handleRegister = (e) => {
+        e.preventDefault();
+        // console.log(e.target);
+        const form = e.target;
+        const name = form.name.value;
+        const photo = form.photo.value;
+        const email = form.email.value;
+        const password = form.password.value;
+        console.log(name, photo, email, password);
+        createUser(email, password)
+            .then(result => {
+                const user = result.user;
+                console.log(user);
+                setUser(user)
+            })
+            .catch(error => {
+                console.log(error);
+                alert(error.message)
+                // setError(error.message)
+
+            })
+
+
+
+    }
+    return (
+        <div>
+            <div className="hero">
+                <div className="hero-content flex-col">
+                    <div className="text-center">
+                        <h1 className="text-5xl font-bold">Register Now!</h1>
+                        <p className="py-6 text-center">
+                            Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
+                            quasi. In deleniti eaque aut repudiandae et a id nisi.
+                        </p>
+                    </div>
+                    <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                        <div className="card-body">
+                            <form onSubmit={handleRegister}>
+                                <fieldset className="fieldset">
+                                    {/* Name and Photo */}
+                                    <label className="label">Name</label>
+                                    <input required type="text" name="name" className="input" placeholder="Your Name" />
+                                    <label className="label">Your Photo</label>
+                                    <input required type="text" name="photo" className="input" placeholder="Photo URL" />
+                                    {/* Email and Pass */}
+                                    <label className="label">Email</label>
+                                    <input required type="email" name="email" className="input" placeholder="Email" />
+                                    <label className="label">Password</label>
+                                    <input required type='password' name="password" className="input" placeholder="Password" />
+
+                                    {/* <div className="relative">
+                                        <input type={showPass ? 'text' : 'password'} name="password" className="input" placeholder="Password" />
+                                        <button
+                                            onClick={handleShowPass}
+                                            className="btn btn-xs absolute top-2 right-6">{showPass ? <FaEyeSlash /> : <FaEye />}</button>
+                                    </div> */}
+
+                                    <div><a className="link link-hover">Forgot password?</a></div>
+                                    <div>
+                                        <label className="label">
+                                            <input name="terms" type="checkbox" defaultChecked className="checkbox" />
+                                            Accept terms and conditions.
+                                        </label>
+                                    </div>
+                                    <button type="submit" className="btn btn-neutral mt-4">Register</button>
+                                </fieldset>
+                                {/* {
+                                    success && <p className="text-green-500 text-center font-bold">Account Created Successfully</p>
+                                }
+                                {
+                                    error && <p className="text-red-500 text-center font-bold">{error}</p>
+                                } */}
+                            </form>
+                            <p className='font-bold text-center'>Already have an account. <Link to='/login' className="text-blue-400 font-bold">Login</Link></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+};
+
+export default Register;

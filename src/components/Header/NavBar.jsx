@@ -1,15 +1,33 @@
-import React from 'react';
+import React, { use } from 'react';
 import { BiLogOut } from 'react-icons/bi';
 import { Link, Links } from 'react-router';
+import { AuthContext } from '../../provider/AuthProvider';
+import { TbLogin2 } from 'react-icons/tb';
+import { toast } from 'react-toastify';
 
 const NavBar = () => {
+    const { user, logout } = use(AuthContext);
+
+    const handleLogout = () => {
+        console.log('logout');
+        logout().then(() => {
+            toast('Logged out successfully!')
+            // Sign-out successful.
+        }).catch((error) => {
+            // An error happened.
+        });
+
+    }
+
+
     const links = <>
         <Link to='/'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] active:bg-green-500 active:font-bold'>Home</li></Link>
         <Link to='/apps'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Apps</li></Link>
-        <Link to='installed'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>   
+        <Link to='installed'><li className='ml-4 text-xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
     </>
     return (
         <div className="navbar bg-base-100 shadow-sm">
+
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost md:hidden">
@@ -25,6 +43,7 @@ const NavBar = () => {
                     <img className='h-[50px] w-[50px] rounded-full' src="/logo.png" alt="" />
                     <p className="font-bold md:ml-2 text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">YOUR GAMES</p>
                 </div>
+                <div>{user && user.email}</div>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
@@ -32,7 +51,9 @@ const NavBar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <a className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut/>Logout</a>
+                {
+                    user ? <Link to='/login'><a onClick={handleLogout} className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut /> Logout</a></Link> : <Link to='/login'><a  className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""> <TbLogin2 />Login</a></Link>
+                }
             </div>
         </div>
     );

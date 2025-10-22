@@ -6,6 +6,8 @@ import Home from '../pages/Home/Home';
 import AllApps from '../pages/AllApps/AllApps';
 import AppDetails from '../pages/AppDetails/AppDetails';
 import InstalledApps from '../pages/InstalledApps/InstalledApps';
+import Login from '../pages/Login/Login';
+import Register from '../pages/Register/Register';
 
 export const router = createBrowserRouter([
   {
@@ -32,6 +34,14 @@ export const router = createBrowserRouter([
         path: '/appDetails/:id',
         loader: () => fetch('/appsData.json'),
         Component: AppDetails
+      },
+      {
+        path: '/login',
+        Component: Login
+      },
+      {
+        path: 'register',
+        Component: Register
       }
   
     ]
