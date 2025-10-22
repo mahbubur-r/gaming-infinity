@@ -1,0 +1,387 @@
+[
+  {
+    "image": "https://i.ibb.co/Ngncf10m/pexels-othmar-792051.jpg",
+    "title": "God of War Ragnarök",
+    "companyName": "Santa Monica Studio",
+    "id": 1,
+    "description": "Kratos and Atreus journey to each of the Nine Realms in search of answers.",
+    "size": 84000,
+    "reviews": "1.8M",
+    "ratingAvg": 4.9,
+    "downloads": "20M",
+    "appDetails": "Kratos and Atreus journey to each of the Nine Realms in search of answers as Asgardian forces prepare for a prophesied battle.",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 1700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5g0fBTw7/pexels-marc-218740-695266.jpg ",
+    "title": "Horizon Forbidden West",
+    "companyName": "Guerrilla Games",
+    "id": 2,
+    "description": "Aloy braves a majestic but dangerous frontier, facing new machine threats.",
+    "size": 92000,
+    "reviews": "1.1M",
+    "ratingAvg": 4.7,
+    "downloads": "15M",
+    "appDetails": "Aloy braves a majestic but dangerous frontier, facing new machine threats and uncovering ancient mysteries.",
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/k24L33M1/pexels-suzyhazelwood-1329644.jpg",
+    "title": "Starfield",
+    "companyName": "Bethesda Game Studios",
+    "id": 3,
+    "description": "An open‐world RPG set amongst the stars, where you create any character you want.",
+    "size": 125000,
+    "reviews": "850K",
+    "ratingAvg": 4.2,
+    "downloads": "12M",
+    "appDetails": "An open‐world RPG set amongst the stars, where you create any character you want and explore with unparalleled freedom.",
+    "ratings": [
+      { "name": "1 star", "count": 90000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 330000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/pBYGCXm4/pexels-lulizler-3165335.jpg",  
+    "title": "Forza Horizon 5",
+    "companyName": "Playground Games",
+    "id": 4,
+    "description": "Explore the vibrant and ever-evolving open-world landscapes of Mexico.",
+    "size": 110000,
+    "reviews": "950K",
+    "ratingAvg": 4.8,
+    "downloads": "30M",
+    "appDetails": "Explore the vibrant and ever-evolving open-world landscapes of Mexico with limitless, fun driving action.",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 180000 },
+      { "name": "5 star", "count": 700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/nM6x2S4t/pexels-pixabay-163064-1.jpg",
+    "title": "Street Fighter 6",
+    "companyName": "Capcom",
+    "id": 5,
+    "description": "The next evolution of the fighting genre, featuring classic masters and new favorites.",
+    "size": 60000,
+    "reviews": "400K",
+    "ratingAvg": 4.6,
+    "downloads": "5M",
+    "appDetails": "The next evolution of the fighting genre, featuring classic masters and new fan favorites in stunning visual detail.",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 240000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/4ZCN5gNv/pexels-inspiredimages-139167.jpg",
+    "title": "Mortal Kombat 1",
+    "companyName": "NetherRealm Studios",
+    "id": 6,
+    "description": "A reborn Mortal Kombat Universe created by Fire God Liu Kang.",
+    "size": 100000,
+    "reviews": "380K",
+    "ratingAvg": 4.5,
+    "downloads": "4.5M",
+    "appDetails": "A reborn Mortal Kombat Universe created by Fire God Liu Kang, featuring reimagined fighters and a new fighting system.",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 230000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/JwD1CGJp/pexels-pixabay-262333.jpg",
+    "title": "Final Fantasy XVI",
+    "companyName": "Square Enix",
+    "id": 7,
+    "description": "A dark fantasy action-RPG following Clive Rosfield on a quest for revenge.",
+    "size": 90000,
+    "reviews": "510K",
+    "ratingAvg": 4.7,
+    "downloads": "6M",
+    "appDetails": "A dark fantasy action-RPG following Clive Rosfield on a quest for revenge in the epic land of Valisthea.",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 120000 },
+      { "name": "5 star", "count": 340000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/7t8WZ8F8/pexels-pixabay-260024.jpg",
+    "title": "Resident Evil 4 (Remake)",
+    "companyName": "Capcom",
+    "id": 8,
+    "description": "A complete reimagining of the 2005 classic, blending iconic gameplay with modernized controls.",
+    "size": 68000,
+    "reviews": "720K",
+    "ratingAvg": 4.9,
+    "downloads": "8M",
+    "appDetails": "A complete reimagining of the 2005 classic, blending iconic gameplay with modernized controls and visuals.",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 650000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/PZcVBgTy/pexels-mayday-1365795.jpg",
+    "title": "Dead Space (Remake)",
+    "companyName": "Motive Studio",
+    "id": 9,
+    "description": "The sci-fi survival-horror classic returns, rebuilt from the ground up.",
+    "size": 55000,
+    "reviews": "430K",
+    "ratingAvg": 4.8,
+    "downloads": "5M",
+    "appDetails": "The sci-fi survival-horror classic returns, rebuilt from the ground up to offer a deeper, more immersive experience.",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 320000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/nM6x2S4t/pexels-pixabay-163064-1.jpg",
+    "title": "Marvel’s Spider-Man 2",
+    "companyName": "Insomniac Games",
+    "id": 10,
+    "description": "Peter Parker and Miles Morales team up to face the ultimate test as Venom threatens their city.",
+    "size": 98000,
+    "reviews": "1.3M",
+    "ratingAvg": 4.8,
+    "downloads": "18M",
+    "appDetails": "Peter Parker and Miles Morales team up to face the ultimate test as the symbiote-wielding Venom threatens their city.",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 140000 },
+      { "name": "5 star", "count": 1100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/vMbhTBD/pexels-tombrand-1637438.jpg",
+    "title": "The Sims 4",
+    "companyName": "Maxis",
+    "id": 11,
+    "description": "Create and control unique Sims, build their dream homes, and explore vibrant worlds.",
+    "size": 50000,
+    "reviews": "2.2M",
+    "ratingAvg": 4.3,
+    "downloads": "80M",
+    "appDetails": "Create and control unique Sims, build their dream homes, and explore vibrant worlds in this life simulation game.",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 550000 },
+      { "name": "5 star", "count": 1000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/23PZsfrN/pexels-jadson-thomas-164235-1500610.jpg",
+    "title": "Fall Guys",
+    "companyName": "Mediatonic",
+    "id": 12,
+    "description": "A free-to-play, massively multiplayer party royale game with absurd obstacle courses.",
+    "size": 18000,
+    "reviews": "1.9M",
+    "ratingAvg": 4.2,
+    "downloads": "60M",
+    "appDetails": "A free-to-play, cross-platform, massively multiplayer party royale game where players compete in absurd obstacle courses.",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 420000 },
+      { "name": "5 star", "count": 800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/gMCcf359/pexels-element5-1293261.jpg ",
+    "title": "Deep Rock Galactic",
+    "companyName": "Ghost Ship Games",
+    "id": 13,
+    "description": "A 1-4 player co-op FPS featuring space Dwarves and destructible environments.",
+    "size": 3000,
+    "reviews": "350K",
+    "ratingAvg": 4.8,
+    "downloads": "10M",
+    "appDetails": "A 1-4 player co-op FPS featuring space Dwarves, destructible environments, procedural-generated caves, and alien monsters.",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 285000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/GQdtkCsH/pexels-pixabay-459762.jpg",
+    "title": "Valheim",
+    "companyName": "Iron Gate Studio",
+    "id": 14,
+    "description": "A brutal exploration and survival game set in a world inspired by Norse mythology.",
+    "size": 12000,
+    "reviews": "600K",
+    "ratingAvg": 4.7,
+    "downloads": "12M",
+    "appDetails": "A brutal exploration and survival game for 1-10 players, set in a procedurally-generated world inspired by Norse mythology.",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 452000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/bg52kQ5P/pexels-jeshoots-com-147458-442576.jpg",
+    "title": "Phasmophobia",
+    "companyName": "Kinetic Games",
+    "id": 15,
+    "description": "A 4-player online co-op psychological horror where you hunt ghosts.",
+    "size": 17000,
+    "reviews": "750K",
+    "ratingAvg": 4.6,
+    "downloads": "15M",
+    "appDetails": "A 4-player online co-op psychological horror where you and your team of paranormal investigators enter haunted locations.",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 150000 },
+      { "name": "5 star", "count": 515000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/xtYZzcHf/pexels-pixabay-371924.jpg",
+    "title": "Escape from Tarkov",
+    "companyName": "Battlestate Games",
+    "id": 16,
+    "description": "A hardcore and realistic online first-person action RPG/Simulator with MMO features.",
+    "size": 35000,
+    "reviews": "480K",
+    "ratingAvg": 4.3,
+    "downloads": "9M",
+    "appDetails": "A hardcore and realistic online first-person action RPG/Simulator with MMO features and a story-driven walkthrough.",
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/gFHzd6K1/pexels-pixabay-278918.jpg",
+    "title": "Monster Hunter Rise",
+    "companyName": "Capcom",
+    "id": 17,
+    "description": "Hunt gigantic monsters in a Japanese-inspired setting, using new tools like the Wirebug.",
+    "size": 36000,
+    "reviews": "390K",
+    "ratingAvg": 4.7,
+    "downloads": "14M",
+    "appDetails": "Hunt gigantic monsters in a Japanese-inspired setting, using new tools like the Wirebug for dynamic aerial combat.",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 80000 },
+      { "name": "5 star", "count": 270000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/yBGSmcGN/pexels-pixabay-275033.jpg",
+    "title": "It Takes Two",
+    "companyName": "Hazelight Studios",
+    "id": 18,
+    "description": "A genre-bending platform adventure built purely for co-op.",
+    "size": 50000,
+    "reviews": "410K",
+    "ratingAvg": 4.9,
+    "downloads": "16M",
+    "appDetails": "A genre-bending platform adventure built purely for co-op. Play as a clashing couple turned into dolls.",
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 372000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Pzc27tY3/pexels-fabianreitmeier-707837.jpg",
+    "title": "Destiny 2",
+    "companyName": "Bungie",
+    "id": 19,
+    "description": "An action MMO with one evolving world that you and your friends can join anytime.",
+    "size": 105000,
+    "reviews": "1.4M",
+    "ratingAvg": 4.3,
+    "downloads": "70M",
+    "appDetails": "An action MMO with one evolving world that you and your friends can join anytime, anywhere, absolutely free.",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 600000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/9kZGR9X0/pexels-pixabay-267355.jpg",
+    "title": "Diablo II: Resurrected",
+    "companyName": "Blizzard Entertainment",
+    "id": 20,
+    "description": "The definitive remastering of the classic action RPG, complete with modern 3D graphics.",
+    "size": 30000,
+    "reviews": "280K",
+    "ratingAvg": 4.5,
+    "downloads": "7M",
+    "appDetails": "The definitive remastering of the classic action RPG, complete with modern 3D graphics and quality-of-life updates.",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 170000 }
+    ]
+  }
+]
+
+
+
+
+
