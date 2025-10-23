@@ -45,7 +45,7 @@ const NavBar = () => {
                     </div>
                     <div className='flex justify-between items-center md:ml-10'>
                         <img className='h-[50px] w-[50px] rounded-full' src="/logo.png" alt="" />
-                        <p className="font-bold md:ml-2 text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">YOUR GAMES</p>
+                        <p className="font-bold md:ml-2 text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
                     </div>
 
                 </div>
