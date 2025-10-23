@@ -9,6 +9,7 @@ import InstalledApps from '../pages/InstalledApps/InstalledApps';
 import Login from '../pages/Login/Login';
 import Register from '../pages/Register/Register';
 import PrivateRoute from '../provider/PrivateRoute';
+import Loading from '../pages/Loading/Loading';
 
 export const router = createBrowserRouter([
   {
@@ -18,25 +19,31 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
-        loader: () => fetch('/appsData.json'),
         Component: Home,
+        loader: () => fetch('/appsData.json'),
+        hydrateFallbackElement: <Loading></Loading>,
+        
       },
       {
         path: '/apps',
+        Component: AllApps,
         loader: () => fetch("/appsData.json"),
-        Component: AllApps
+        hydrateFallbackElement: <Loading></Loading>,
+        
       },
       {
         path: '/installed',
         element: <PrivateRoute> <InstalledApps></InstalledApps> </PrivateRoute>,
         loader: () => fetch('/appsData.json'),
+        hydrateFallbackElement: <Loading></Loading>,
         // Component: InstalledApps
       },
       {
         path: '/appDetails/:id',
         element: <PrivateRoute> <AppDetails></AppDetails> </PrivateRoute>,
         // Component: AppDetails,
-        loader: () => fetch('/appsData.json')
+        loader: () => fetch('/appsData.json'),
+        hydrateFallbackElement: <Loading></Loading>,
         
       },
       {

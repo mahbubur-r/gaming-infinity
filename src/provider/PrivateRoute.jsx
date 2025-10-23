@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { AuthContext } from './AuthProvider';
 import { Navigate, useLocation } from 'react-router';
+import Loading from '../pages/Loading/Loading';
 
 const PrivateRoute = ({ children }) => {
     const { user, loading } = use(AuthContext)
@@ -9,9 +10,7 @@ const PrivateRoute = ({ children }) => {
     
     // console.log(user, user);
     if (loading) {
-        return <div className="flex items-center justify-center min-h-screen w-full">
-            <span className="loading loading-infinity loading-xl"></span>
-        </div>
+        return <Loading></Loading>
     }
 
     //if-> user return children

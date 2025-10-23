@@ -55,14 +55,17 @@ const NavBar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
+                    <img className='w-12 h-12 mr-1 rounded-full border-2 text-[#b413e1]' src={`${user ? user.photoURL : ''}`}/>
+                    <div>
                     {
                         user ? <Link to='/login'><a onClick={handleLogout} className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut /> Logout</a></Link> : <Link to='/login'><a className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""> <TbLogin2 />Login</a></Link>
                     }
                 </div>
+                </div>
 
             </div>
             <div className=' mt-2 text-center font-bold text-2xl text-[#b413e1] '>
-                   {user? user.email : ''}
+                   {user? user.name : ''}
                 </div>
         </div>
     );

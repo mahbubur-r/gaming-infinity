@@ -3,11 +3,11 @@ import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthProvider';
 import { FaEye, FaEyeSlash } from 'react-icons/fa';
 
-const Register = () => { 
-    const { createUser, setUser } = use(AuthContext)
+const Register = () => {
+    const { createUser, setUser, updateUser } = use(AuthContext)
     const location = useLocation();
     const navigate = useNavigate();
-    
+
     const handleRegister = (e) => {
         e.preventDefault();
         // console.log(e.target);
@@ -21,7 +21,17 @@ const Register = () => {
             .then(result => {
                 const user = result.user;
                 console.log(user);
-                setUser(user)
+                // update user
+                updateUser({ displayName: name, photoURL: photo }).then(() => {
+                    setUser({...user, displayName: name, photoURL: photo })
+                })
+                .catch((error) => {
+                    console.log(error);
+                    setUser(user);
+                    
+                    // An error occurred
+                    // ...
+                 });
                 e.target.reset();
                 navigate(location.state || '/')
 
