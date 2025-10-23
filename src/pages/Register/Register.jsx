@@ -1,9 +1,13 @@
-import React, { use } from 'react';
-import { Link } from 'react-router';
+import React, { use, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthProvider';
+import { FaEye, FaEyeSlash } from 'react-icons/fa';
 
 const Register = () => { 
     const { createUser, setUser } = use(AuthContext)
+    const location = useLocation();
+    const navigate = useNavigate();
+    
     const handleRegister = (e) => {
         e.preventDefault();
         // console.log(e.target);
@@ -18,6 +22,9 @@ const Register = () => {
                 const user = result.user;
                 console.log(user);
                 setUser(user)
+                e.target.reset();
+                navigate(location.state || '/')
+
             })
             .catch(error => {
                 console.log(error);
@@ -25,8 +32,12 @@ const Register = () => {
                 // setError(error.message)
 
             })
+    }
 
-
+    const [showPass, setShowPass] = useState(false);
+    const handleShowPass = (event) => {
+        event.preventDefault();
+        setShowPass(!showPass);
 
     }
     return (
@@ -53,14 +64,12 @@ const Register = () => {
                                     <label className="label">Email</label>
                                     <input required type="email" name="email" className="input" placeholder="Email" />
                                     <label className="label">Password</label>
-                                    <input required type='password' name="password" className="input" placeholder="Password" />
-
-                                    {/* <div className="relative">
+                                    <div className="relative">
                                         <input type={showPass ? 'text' : 'password'} name="password" className="input" placeholder="Password" />
                                         <button
                                             onClick={handleShowPass}
                                             className="btn btn-xs absolute top-2 right-6">{showPass ? <FaEyeSlash /> : <FaEye />}</button>
-                                    </div> */}
+                                    </div>
 
                                     <div><a className="link link-hover">Forgot password?</a></div>
                                     <div>

@@ -18,7 +18,7 @@ const InstalledApps = () => {
         setInstalledList(prev => prev.filter(app => app.id !== id)); // remove from UI
         Swal.fire({
             title: "Uninstallation Completed!",
-            icon: "error",
+            icon: "success",
             draggable: true
         });
     };

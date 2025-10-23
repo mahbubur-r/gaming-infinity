@@ -1,7 +1,8 @@
-import React, { use } from 'react';
+import React, { use, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { toast } from 'react-toastify';
 import { AuthContext } from '../../provider/AuthProvider';
+import { FaEye, FaEyeSlash } from 'react-icons/fa';
 
 const Login = () => {
 
@@ -9,6 +10,8 @@ const Login = () => {
     const location = useLocation();
     console.log(location);
     const navigate = useNavigate();
+    const [success, setSuccess] = useState(false);
+    const [error, setError] = useState('');
     
 
     const handleLogin = (e) => {
@@ -22,15 +25,23 @@ const Login = () => {
                 const user = result.user
                 console.log(user);
                 navigate(`${location.state ? location.state : '/'}`)
+                setSuccess(true)
                 toast('Login Successfully!')
+
             })
             .catch(error =>{
                 console.log(error.message);
-                alert(error.message)
+                setError(error.message)
                 
-            })
-            
+            })     
     }
+
+    const [showPass, setShowPass] = useState(false);
+        const handleShowPass = (event) => {
+            event.preventDefault();
+            setShowPass(!showPass);
+        }
+
     return (
         <div className="hero pt-20 max-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
@@ -41,21 +52,26 @@ const Login = () => {
                     <form onSubmit={handleLogin}>
                         <fieldset className="fieldset">
                             <label className="label">Email</label>
-                            <input name='email' type="email" className="input" placeholder="Email" />
+                            <input required name='email' type="email" className="input" placeholder="Email" />
                             <label className="label">Password</label>
-                            <input name='password' type="password" className="input" placeholder="Password" />
-                            {/* <div >
-                                <a onClick={handleForgetPassword} className="link link-hover">Forgot password?</a>
-                            </div> */}
+                            <div className="relative">
+                                        <input required type={showPass ? 'text' : 'password'} name="password" className="input" placeholder="Password" />
+                                        <button
+                                            onClick={handleShowPass}
+                                            className="btn btn-xs absolute top-2 right-6">{showPass ? <FaEyeSlash /> : <FaEye />}</button>
+                                    </div>
+                            <div >
+                                <a className="link link-hover">Forgot password?</a>
+                            </div>
                             <button type="submit" className="btn btn-neutral mt-4">Login</button>
                         </fieldset>
-                        {/* {
+                        {
                             success && <p className='text-green-500 font-bold'>Login Successfully!</p>
                         }
 
                         {
                             error && <p className='text-red-500'>{error}</p>
-                        } */}
+                        }
                     </form>
                     {/* Google */}
                     {/* <button className="btn bg-white text-black border-[#e5e5e5]">
