@@ -9,7 +9,7 @@ const NavBar = () => {
     const { user, logout } = use(AuthContext);
 
     const handleLogout = () => {
-        console.log('logout');
+        // console.log('logout');
         logout().then(() => {
             toast('Logged out successfully!')
             // Sign-out successful.
@@ -55,7 +55,7 @@ const NavBar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <img className='w-12 h-12 mr-1 rounded-full border-2 text-[#b413e1]' src={`${user ? user.photoURL : ''}`}/>
+                    <img className={`mr-1 ${user ? 'w-12 h-12 rounded-full text-center border-2 text-[#b413e1]' : 'w-12 h-12 rounded-full border-2 text-black'}`} src={`${user ? user.photoURL : '/user.png'}`} alt="User"/>
                     <div>
                     {
                         user ? <Link to='/login'><a onClick={handleLogout} className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut /> Logout</a></Link> : <Link to='/login'><a className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""> <TbLogin2 />Login</a></Link>

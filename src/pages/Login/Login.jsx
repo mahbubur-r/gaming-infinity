@@ -8,7 +8,7 @@ const Login = () => {
 
     const {loginUser} = use(AuthContext)
     const location = useLocation();
-    console.log(location);
+    // console.log(location);
     const navigate = useNavigate();
     const [success, setSuccess] = useState(false);
     const [error, setError] = useState('');
@@ -19,11 +19,11 @@ const Login = () => {
         const form = e.target;
         const email = form.email.value;
         const password = form.password.value;
-        console.log({email, password});
+        // console.log({email, password});
         loginUser(email, password)
             .then(result =>{
                 const user = result.user
-                console.log(user);
+                // console.log(user);
                 navigate(`${location.state ? location.state : '/'}`)
                 setSuccess(true)
                 toast('Login Successfully!')

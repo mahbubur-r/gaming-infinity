@@ -19,7 +19,7 @@ const addToStoreDb = (id) =>{
     }
     else{
         installedAppData.push(id);
-        console.log(installedAppData);
+        // console.log(installedAppData);
         const data = JSON.stringify(installedAppData)
         localStorage.setItem('installedApp',data)
     }

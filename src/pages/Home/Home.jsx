@@ -12,6 +12,7 @@ const Home = () => {
     return (
         <div>
             <title>Gaming Infinity-Home</title>
+            {import.meta.env.VITE_name}
             <Banner></Banner>
             <OurApps appsData={appsData}></OurApps>
         </div>

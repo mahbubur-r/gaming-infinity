@@ -16,22 +16,22 @@ const Register = () => {
         const photo = form.photo.value;
         const email = form.email.value;
         const password = form.password.value;
-        console.log(name, photo, email, password);
+        // console.log(name, photo, email, password);
         createUser(email, password)
             .then(result => {
                 const user = result.user;
-                console.log(user);
+                // console.log(user);
                 // update user
                 updateUser({ displayName: name, photoURL: photo }).then(() => {
-                    setUser({...user, displayName: name, photoURL: photo })
+                    setUser({ ...user, displayName: name, photoURL: photo })
                 })
-                .catch((error) => {
-                    console.log(error);
-                    setUser(user);
-                    
-                    // An error occurred
-                    // ...
-                 });
+                    .catch((error) => {
+                        console.log(error);
+                        setUser(user);
+
+                        // An error occurred
+                        // ...
+                    });
                 e.target.reset();
                 navigate(location.state || '/')
 
