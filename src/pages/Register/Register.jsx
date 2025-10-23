@@ -88,7 +88,7 @@ const Register = () => {
                                             Accept terms and conditions.
                                         </label>
                                     </div>
-                                    <button type="submit" className="btn btn-neutral mt-4">Register</button>
+                                    <button type="submit" className="btn btn-neutral mt-4 border-[#b413e1] bg-[#b413e1 bg-[#b413e1]">Register</button>
                                 </fieldset>
                                 {/* {
                                     success && <p className="text-green-500 text-center font-bold">Account Created Successfully</p>

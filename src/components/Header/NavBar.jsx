@@ -26,7 +26,12 @@ const NavBar = () => {
     const links = <>
         <Link to='/'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Home</li></Link>
         <Link to='/apps'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Games</li></Link>
-        <Link to='installed'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
+        <Link to='/installed'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
+        {
+            user && <>
+                <Link to='/my-profile'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Profile</li> </Link>
+            </>
+        }
     </>
     return (
         <div>

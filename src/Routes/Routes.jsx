@@ -10,6 +10,8 @@ import Login from '../pages/Login/Login';
 import Register from '../pages/Register/Register';
 import PrivateRoute from '../provider/PrivateRoute';
 import Loading from '../pages/Loading/Loading';
+import UpdateProfile from '../pages/UpdateProfile/UpdateProfile';
+import MyProfile from '../pages/MyProfile/MyProfile';
 
 export const router = createBrowserRouter([
   {
@@ -53,6 +55,14 @@ export const router = createBrowserRouter([
       {
         path: 'register',
         Component: Register
+      },
+      {
+        path: '/update-profile',
+        element: <UpdateProfile></UpdateProfile>
+      },
+      {
+        path: '/my-profile',
+        element: <MyProfile></MyProfile>
       }
   
     ]
