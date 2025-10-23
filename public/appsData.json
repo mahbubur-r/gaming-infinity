@@ -1,7 +1,7 @@
 [
   {
-    "image": "https://i.ibb.co/Ngncf10m/pexels-othmar-792051.jpg",
-    "title": "God of War Ragnarök",
+    "image": "https://i.ibb.co/DH1LvWTj/game1.jpg",
+    "title": "GOD OF WAR",
     "companyName": "Santa Monica Studio",
     "id": 1,
     "description": "Kratos and Atreus journey to each of the Nine Realms in search of answers.",
@@ -19,8 +19,8 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/5g0fBTw7/pexels-marc-218740-695266.jpg ",
-    "title": "Horizon Forbidden West",
+    "image": "https://i.ibb.co/d07SjCDY/game2.png",
+    "title": "THE WITCHER ",
     "companyName": "Guerrilla Games",
     "id": 2,
     "description": "Aloy braves a majestic but dangerous frontier, facing new machine threats.",
@@ -38,16 +38,16 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/k24L33M1/pexels-suzyhazelwood-1329644.jpg",
-    "title": "Starfield",
+    "image": "https://i.ibb.co/kgBM3M9j/game3.jpg",
+    "title": "CALL OF DUTY",
     "companyName": "Bethesda Game Studios",
     "id": 3,
-    "description": "An open‐world RPG set amongst the stars, where you create any character you want.",
+    "description": "An open‐world RPG set amongst the stars, where you create.",
     "size": 125000,
     "reviews": "850K",
     "ratingAvg": 4.2,
     "downloads": "12M",
-    "appDetails": "An open‐world RPG set amongst the stars, where you create any character you want and explore with unparalleled freedom.",
+    "appDetails": "An open‐world RPG set amongst the stars, where you create any character you want.",
     "ratings": [
       { "name": "1 star", "count": 90000 },
       { "name": "2 star", "count": 80000 },
@@ -57,8 +57,8 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/pBYGCXm4/pexels-lulizler-3165335.jpg",  
-    "title": "Forza Horizon 5",
+    "image": "https://i.ibb.co/Qv8013Lx/game4.jpg",  
+    "title": "FIREEMBLEM THREE HOUSE ",
     "companyName": "Playground Games",
     "id": 4,
     "description": "Explore the vibrant and ever-evolving open-world landscapes of Mexico.",
@@ -76,11 +76,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/nM6x2S4t/pexels-pixabay-163064-1.jpg",
+    "image": "https://i.ibb.co/7q0xPwj/elden-ring-patch-incoming-performance-issues-save-data.jpg",
     "title": "Street Fighter 6",
     "companyName": "Capcom",
     "id": 5,
-    "description": "The next evolution of the fighting genre, featuring classic masters and new favorites.",
+    "description": "The next evolution of the fighting genre, featuring classic.",
     "size": 60000,
     "reviews": "400K",
     "ratingAvg": 4.6,
@@ -95,11 +95,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/4ZCN5gNv/pexels-inspiredimages-139167.jpg",
+    "image": "https://i.ibb.co/nM9VwZMS/RAD-Ali-T-TMNT-Banner-740-800-Logo-2-12549.webp",
     "title": "Mortal Kombat 1",
     "companyName": "NetherRealm Studios",
     "id": 6,
-    "description": "A reborn Mortal Kombat Universe created by Fire God Liu Kang.",
+    "description": "A reborn Mortal Kombat Universe Fire God Liu Kang.",
     "size": 100000,
     "reviews": "380K",
     "ratingAvg": 4.5,
@@ -114,11 +114,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/JwD1CGJp/pexels-pixabay-262333.jpg",
+    "image": "https://i.ibb.co/ynJqS3RY/im-still-waiting-for-the-remastered-version-v0-8kyawsqqsece1.webp",
     "title": "Final Fantasy XVI",
     "companyName": "Square Enix",
     "id": 7,
-    "description": "A dark fantasy action-RPG following Clive Rosfield on a quest for revenge.",
+    "description": "A dark fantasy action-RPG following quest for revenge.",
     "size": 90000,
     "reviews": "510K",
     "ratingAvg": 4.7,
@@ -133,11 +133,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/7t8WZ8F8/pexels-pixabay-260024.jpg",
+    "image": "https://i.ibb.co/Xkssxv2s/WM-VG-Top-10-Most-Video-Popular-Games-of-the-Century-So-Far-I4-N9-H8-MPF-480.webp",
     "title": "Resident Evil 4 (Remake)",
     "companyName": "Capcom",
     "id": 8,
-    "description": "A complete reimagining of the 2005 classic, blending iconic gameplay with modernized controls.",
+    "description": "A complete reimagining of the 2005 classic.",
     "size": 68000,
     "reviews": "720K",
     "ratingAvg": 4.9,
@@ -152,11 +152,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/PZcVBgTy/pexels-mayday-1365795.jpg",
+    "image": "https://i.ibb.co/nNkwZgcs/ff-tactics.jpg",
     "title": "Dead Space (Remake)",
     "companyName": "Motive Studio",
     "id": 9,
-    "description": "The sci-fi survival-horror classic returns, rebuilt from the ground up.",
+    "description": "The sci-fi survival-horror the ground up.",
     "size": 55000,
     "reviews": "430K",
     "ratingAvg": 4.8,
@@ -175,7 +175,7 @@
     "title": "Marvel’s Spider-Man 2",
     "companyName": "Insomniac Games",
     "id": 10,
-    "description": "Peter Parker and Miles Morales team up to face the ultimate test as Venom threatens their city.",
+    "description": "Peter Parker and Miles Morales team up to face.",
     "size": 98000,
     "reviews": "1.3M",
     "ratingAvg": 4.8,
@@ -190,11 +190,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/vMbhTBD/pexels-tombrand-1637438.jpg",
+    "image": "https://i.ibb.co/0VvyJGkw/Top-10-Video-Games-with-Most-Popular-Merchandise.webp",
     "title": "The Sims 4",
     "companyName": "Maxis",
     "id": 11,
-    "description": "Create and control unique Sims, build their dream homes, and explore vibrant worlds.",
+    "description": "Create and control and explore vibrant worlds.",
     "size": 50000,
     "reviews": "2.2M",
     "ratingAvg": 4.3,
@@ -209,11 +209,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/23PZsfrN/pexels-jadson-thomas-164235-1500610.jpg",
+    "image": "https://i.ibb.co/JwD1CGJp/pexels-pixabay-262333.jpg",
     "title": "Fall Guys",
     "companyName": "Mediatonic",
     "id": 12,
-    "description": "A free-to-play, massively multiplayer party royale game with absurd obstacle courses.",
+    "description": "A free-to-play, massively multiplayer absurd obstacle courses.",
     "size": 18000,
     "reviews": "1.9M",
     "ratingAvg": 4.2,
@@ -232,7 +232,7 @@
     "title": "Deep Rock Galactic",
     "companyName": "Ghost Ship Games",
     "id": 13,
-    "description": "A 1-4 player co-op FPS featuring space Dwarves and destructible environments.",
+    "description": "A 1-4 player co-op FPS featuring destructible environments.",
     "size": 3000,
     "reviews": "350K",
     "ratingAvg": 4.8,
@@ -247,11 +247,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/GQdtkCsH/pexels-pixabay-459762.jpg",
+    "image": "https://i.ibb.co/kgBM3M9j/game3.jpg",
     "title": "Valheim",
     "companyName": "Iron Gate Studio",
     "id": 14,
-    "description": "A brutal exploration and survival game set in a world inspired by Norse mythology.",
+    "description": "A brutal exploration and survival inspired by Norse mythology.",
     "size": 12000,
     "reviews": "600K",
     "ratingAvg": 4.7,
@@ -266,11 +266,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/bg52kQ5P/pexels-jeshoots-com-147458-442576.jpg",
+    "image": "https://i.ibb.co/Qv8013Lx/game4.jpg",
     "title": "Phasmophobia",
     "companyName": "Kinetic Games",
     "id": 15,
-    "description": "A 4-player online co-op psychological horror where you hunt ghosts.",
+    "description": "A 4-player online co-op where you hunt ghosts.",
     "size": 17000,
     "reviews": "750K",
     "ratingAvg": 4.6,
@@ -285,11 +285,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/xtYZzcHf/pexels-pixabay-371924.jpg",
+    "image": "https://i.ibb.co/d07SjCDY/game2.png",
     "title": "Escape from Tarkov",
     "companyName": "Battlestate Games",
     "id": 16,
-    "description": "A hardcore and realistic online first-person action RPG/Simulator with MMO features.",
+    "description": "A hardcore and realistic RPG/Simulator with MMO features.",
     "size": 35000,
     "reviews": "480K",
     "ratingAvg": 4.3,
@@ -308,7 +308,7 @@
     "title": "Monster Hunter Rise",
     "companyName": "Capcom",
     "id": 17,
-    "description": "Hunt gigantic monsters in a Japanese-inspired setting, using new tools like the Wirebug.",
+    "description": "Hunt gigantic monsters using new tools like the Wirebug.",
     "size": 36000,
     "reviews": "390K",
     "ratingAvg": 4.7,
@@ -323,7 +323,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/yBGSmcGN/pexels-pixabay-275033.jpg",
+    "image": "https://i.ibb.co/Qv8013Lx/game4.jpg",
     "title": "It Takes Two",
     "companyName": "Hazelight Studios",
     "id": 18,
@@ -342,11 +342,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co/Pzc27tY3/pexels-fabianreitmeier-707837.jpg",
+    "image": "https://i.ibb.co/kgBM3M9j/game3.jpg",
     "title": "Destiny 2",
     "companyName": "Bungie",
     "id": 19,
-    "description": "An action MMO with one evolving world that you and your friends can join anytime.",
+    "description": "An action MMO with one evolving friends can join anytime.",
     "size": 105000,
     "reviews": "1.4M",
     "ratingAvg": 4.3,
@@ -365,7 +365,7 @@
     "title": "Diablo II: Resurrected",
     "companyName": "Blizzard Entertainment",
     "id": 20,
-    "description": "The definitive remastering of the classic action RPG, complete with modern 3D graphics.",
+    "description": "The definitive remastering complete 3D graphics.",
     "size": 30000,
     "reviews": "280K",
     "ratingAvg": 4.5,

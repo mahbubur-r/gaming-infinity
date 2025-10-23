@@ -24,18 +24,18 @@ const NavBar = () => {
 
 
     const links = <>
-        <Link to='/'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Home</li></Link>
-        <Link to='/apps'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Games</li></Link>
-        <Link to='/installed'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
+        <Link to='/'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Home</li></Link>
+        <Link to='/games'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0] '>Games</li></Link>
+        <Link to='/installed'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
         {
             user && <>
-                <Link to='/my-profile'><li className='ml-4 text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Profile</li> </Link>
+                <Link to='/my-profile'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Profile</li> </Link>
             </>
         }
     </>
     return (
-        <div>
-            <div className="navbar bg-base-100 shadow-sm">
+        <div className='Navbar parent'>
+            <div className="navbar bg-base-100">
 
                 <div className="navbar-start">
                     <div className="dropdown">
@@ -49,8 +49,8 @@ const NavBar = () => {
                         </ul>
                     </div>
                     <div className='flex justify-between items-center md:ml-10'>
-                        <img className='h-[50px] w-[50px] rounded-full' src="/logo.png" alt="" />
-                        <p className="font-bold md:ml-2 text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
+                        <img className='h-[50px] w-[50px] rounded-full mr-2' src="/logo.png" alt="" />
+                        <p className="font-bold md:ml-2 text-2xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
                     </div>
 
                 </div>

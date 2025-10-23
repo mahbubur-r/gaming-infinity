@@ -13,7 +13,7 @@ const OurApp = ({ singleAppData }) => {
             <div className='rounded-xl'>
                 <div className="card md:w-[350px] bg-base-100 w-[370px] mx-auto shadow-xl p-5">
                     <figure className="p-4 bg-gray-100 w-2/3 mx-auto mt-2">
-                        <img className="h-[150px]" src={image} alt="Shoes" />
+                        <img className="h-[150px]" src={image} alt="Games" />
                     </figure>
 
                     <div className="card-body">

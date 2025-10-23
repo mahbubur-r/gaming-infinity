@@ -24,7 +24,7 @@ const UpdateProfile = () => {
   };
 
   return (
-    <div className="flex justify-center items-center min-h-screen bg-gray-100">
+    <div className="flex justify-center items-center md:min-h-screen my-5 md:bg-gray-100">
       <form
         onSubmit={handleUpdate}
         className="bg-white p-8 rounded-2xl shadow-lg w-96"

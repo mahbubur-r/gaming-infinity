@@ -1,48 +1,68 @@
 import React from 'react';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import 'swiper/css';
+import 'swiper/css/pagination';
+import { Pagination, Autoplay } from 'swiper/modules';
+import { Link } from 'react-router';
+import { FaArrowAltCircleRight } from 'react-icons/fa';
 
 const Banner = () => {
+
+    const slides = [
+        { id: 1, image: '/game1.jpg', title: 'Battle Arena' },
+        { id: 2, image: '/game2.jpg', title: 'Speed Racers' },
+        { id: 3, image: '/game3.jpg', title: 'Mystic Quest' },
+    ];
     return (
         <div>
             <div>
-                <h1 className='text-6xl font-bold text-center mt-5' >We Build <br /> <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Gaming</span> Apps</h1>
-                <p className='text-center mt-3'>At GAMES SHOP, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
+                <section class="text-center py-16 bg-gradient-to-r from-[#1e003e] via-[#4a0b74] to-[#b413e1] text-white">
+
+                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-wide mb-4 hidden md:block">
+                        <span class="text-[#ffcc00]">GAMING INFINITY</span> — Crafting Digital Magic
+                    </h1>
+                    <h2 className="text-5xl md:text-7xl font-bold mt-5">
+                        Powering{" "}
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ffcc00] to-[#ff00e4]">
+                            Gaming
+                        </span>{" "}
+                        Experiences
+                    </h2>
+                    <p class="max-w-2xl mx-auto text-lg text-gray-200 leading-relaxed">
+                        We create innovative gaming apps that make life simpler, smarter, and way more exciting.
+                        Turning your boldest ideas into unforgettable digital experiences.
+                    </p>
+                    <Link to='/games'>
+                        <button class="mt-6 px-6 py-3 bg-[#ffcc00] text-[#1e003e] font-semibold rounded-full shadow-lg hover:scale-105 transition">
+                            Explore Our Games</button>
+                    </Link>
+                </section>
+
             </div>
-            {/* <div className='flex items-center justify-center mx-aoto mt-5'>
-                <div className='flex justify-between items-center ml-10'>
-
-                    <a className="btn w-[150px] text-black" href="https://www.apple.com/app-store/"><img className='h-[30px] w-[30px]' src="/appstore.png" alt="" /> App Store</a>
-                </div>
-
-                <div className='flex justify-between items-center ml-10'>
-
-                    <a className="btn w-[150px] text-black " href="https://play.google.com/store/apps?hl=en"><img className='h-[30px] w-[30px]' src="/playstore.png" alt="" /> Play Store</a>
-                </div>
-            </div> */}
-            {/* <img src="/mobile.png" alt="loading" className="mx-auto mt-5 md:mt-10 mb-0" /> */}
-
-            {/* <div className='md:pt-1 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] pb-3 md:pb-4 md:h-[400px] mx-auto'>
-                <h1 className='text-5xl font-bold text-center pt-3 mt-5 md:mt-15 text-white'>Trusted by Millions, Built for You</h1>
-
-                <div className='flex flex-col md:flex-row justify-center md:gap-25 items-center md:mt-10'>
-                    <div className="text-white text-center items-center mt-5">
-                        <p className="text-white">Total Downloads</p>
-                        <h3 className="text-6xl font-bold">29.6M</h3>
-                        <p className="text-[#1f2937]">21% more than last month</p>
-                    </div>
-
-                    <div className="text-white text-center items-center mt-5">
-                        <p className="text-white">Total Reviews</p>
-                        <h3 className="text-6xl font-bold">906K</h3>
-                        <p className="text-[#1f2937]">46% more than last month</p>
-                    </div>
-
-                    <div className="text-white text-center items-center mt-5">
-                        <p className="text-white">Active Apps</p>
-                        <h3 className="text-6xl font-bold">132+</h3>
-                        <p className="text-[#1f2937]">31 more will Launch</p>
-                    </div>
-                </div>
-            </div> */}
+            <div className="w-full max-w-6xl mx-auto mt-8 rounded-2xl overflow-hidden shadow-lg">
+                <Swiper
+                    modules={[Pagination, Autoplay]}
+                    pagination={{ clickable: true }}
+                    autoplay={{ delay: 3000, disableOnInteraction: false }}
+                    loop={true}
+                    className="h-[250px] sm:h-[400px] md:h-[500px]"
+                >
+                    {slides.map((slide) => (
+                        <SwiperSlide key={slide.id}>
+                            <div
+                                className="relative w-full h-full bg-cover bg-center"
+                                style={{ backgroundImage: `url(${slide.image})` }}
+                            >
+                                {/* <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
+                                    <h2 className="text-3xl md:text-5xl font-bold text-white drop-shadow-md">
+                                        {slide.title}
+                                    </h2>
+                                </div> */}
+                            </div>
+                        </SwiperSlide>
+                    ))}
+                </Swiper>
+            </div>
         </div>
 
     );

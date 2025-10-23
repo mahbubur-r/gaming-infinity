@@ -27,7 +27,7 @@ export const router = createBrowserRouter([
         
       },
       {
-        path: '/apps',
+        path: '/games',
         Component: AllApps,
         loader: () => fetch("/appsData.json"),
         hydrateFallbackElement: <Loading></Loading>,

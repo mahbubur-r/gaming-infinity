@@ -71,7 +71,7 @@ const InstalledApps = () => {
                             alt="No installed apps"
                             className="w-60 h-60 mb-4"
                         />
-                        <p className="text-2xl font-bold text-[#b413e1]">No installed games found!</p>
+                        {/* <p className="text-2xl font-bold text-[#b413e1]">No installed games found!</p> */}
                     </div>
                 ) : (
 
