@@ -58,7 +58,22 @@ const AllApps = () => {
                         Search
                     </button>
                 </div>
+                
             </div>
+            <div>
+                    {filteredApps.length === 0 && (
+                        <div className="flex flex-col justify-center items-center h-64 text-center mt-10">
+                            <img
+                                src="/apperror.png"
+                                alt="No installed apps"
+                                className="w-80 h-80 mb-4"
+                            />
+                            <p className="text-2xl font-bold text-[#b413e1]">
+                                No installed games found!
+                            </p>
+                        </div>
+                    )}
+                </div>
 
             {searchLoading ? (
                 <div className="flex justify-center items-center h-64">

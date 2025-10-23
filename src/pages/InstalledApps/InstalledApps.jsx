@@ -69,9 +69,9 @@ const InstalledApps = () => {
                         <img
                             src="/apperror.png"
                             alt="No installed apps"
-                            className="w-40 h-40 mb-4"
+                            className="w-60 h-60 mb-4"
                         />
-                        <p className="text-xl font-semibold text-[#b413e1]">No installed games found!</p>
+                        <p className="text-2xl font-bold text-[#b413e1]">No installed games found!</p>
                     </div>
                 ) : (
 
