@@ -58,11 +58,11 @@ export const router = createBrowserRouter([
       },
       {
         path: '/update-profile',
-        element: <UpdateProfile></UpdateProfile>
+        element: <PrivateRoute><UpdateProfile></UpdateProfile></PrivateRoute>
       },
       {
-        path: '/my-profile',
-        element: <MyProfile></MyProfile>
+        path: '/profile',
+        element: <PrivateRoute><MyProfile></MyProfile></PrivateRoute>
       }
   
     ]

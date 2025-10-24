@@ -7,6 +7,12 @@ const Register = () => {
     const { createUser, setUser, updateUser } = use(AuthContext)
     const location = useLocation();
     const navigate = useNavigate();
+    const [success, setSuccess] = useState(false);
+    const [error, setError] = useState('');
+
+    const leangthCheck = /^.{6,}$/;
+    const caseCheck = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
+    const charCheck = /^(?=.*[!@#$%^&*(),.?":{}|<>]).+$/;
 
     const handleRegister = (e) => {
         e.preventDefault();
@@ -17,6 +23,28 @@ const Register = () => {
         const email = form.email.value;
         const password = form.password.value;
         // console.log(name, photo, email, password);
+        const terms = e.target.terms.checked;
+        if (!leangthCheck.test(password)) {
+            // console.log('Invalid Pass');
+            setError('Password must be 6 character or longer')
+            return;
+        }
+        else if (!caseCheck.test(password)) {
+            // console.log('Invalid Pass');
+            setError('Password must have at least one uppercase and one lower case character')
+            return;
+        }
+        else if (!charCheck.test(password)) {
+            console.log('Invalid Pass');
+            setError('Password must contain at least one special character (e.g. ! @ # $ % ^ & *).')
+            return;
+        }
+            setSuccess(false)
+            setError('')
+            if (!terms) {
+                setError('Please accept our terms and conditions');
+                return;
+            }
         createUser(email, password)
             .then(result => {
                 const user = result.user;
@@ -90,12 +118,12 @@ const Register = () => {
                                     </div>
                                     <button type="submit" className="btn btn-neutral mt-4 border-[#b413e1] bg-[#b413e1 bg-[#b413e1]">Register</button>
                                 </fieldset>
-                                {/* {
+                                {
                                     success && <p className="text-green-500 text-center font-bold">Account Created Successfully</p>
                                 }
                                 {
                                     error && <p className="text-red-500 text-center font-bold">{error}</p>
-                                } */}
+                                }
                             </form>
                             <p className='font-bold text-center'>Already have an account. <Link to='/login' className="text-blue-400 font-bold">Login</Link></p>
                         </div>

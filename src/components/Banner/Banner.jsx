@@ -5,6 +5,7 @@ import 'swiper/css/pagination';
 import { Pagination, Autoplay } from 'swiper/modules';
 import { Link } from 'react-router';
 import { FaArrowAltCircleRight } from 'react-icons/fa';
+import { motion } from "framer-motion";
 
 const Banner = () => {
 
@@ -21,14 +22,18 @@ const Banner = () => {
                     <h1 class="text-4xl md:text-6xl font-extrabold tracking-wide mb-4 hidden md:block">
                         <span class="text-[#ffcc00]">GAMING INFINITY</span> — Crafting Digital Magic
                     </h1>
-                    <h2 className="text-5xl md:text-7xl font-bold mt-5">
+                    <motion.h2
+                        initial={{ opacity: 0, y: -50 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 2 }}
+                        className="text-5xl md:text-7xl font-bold mt-5">
                         Powering{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ffcc00] to-[#ff00e4]">
                             Gaming
                         </span>{" "}
                         Experiences
-                    </h2>
-                    <p class="max-w-2xl mx-auto text-lg text-gray-200 leading-relaxed">
+                    </motion.h2>
+                    <p class=" mt-5 max-w-2xl mx-auto text-lg text-gray-200 leading-relaxed">
                         We create innovative gaming apps that make life simpler, smarter, and way more exciting.
                         Turning your boldest ideas into unforgettable digital experiences.
                     </p>

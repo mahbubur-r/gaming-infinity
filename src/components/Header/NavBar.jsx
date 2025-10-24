@@ -29,7 +29,7 @@ const NavBar = () => {
         <Link to='/installed'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Installed</li> </Link>
         {
             user && <>
-                <Link to='/my-profile'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Profile</li> </Link>
+                <Link to='/profile'><li className='ml-4 md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]'>Profile</li> </Link>
             </>
         }
     </>
@@ -49,7 +49,9 @@ const NavBar = () => {
                         </ul>
                     </div>
                     <div className='flex justify-between items-center md:ml-10'>
-                        <img className='h-[50px] w-[50px] rounded-full mr-2' src="/logo.png" alt="" />
+                        <Link to='/'>
+                            <img className='h-[50px] w-[50px] rounded-full mr-2' src="/logo.png" alt="" />
+                        </Link>
                         <p className="font-bold md:ml-2 text-2xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
                     </div>
 
@@ -60,18 +62,20 @@ const NavBar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <img className={`mr-1 ${user ? 'w-12 h-12 rounded-full text-center border-2 text-[#b413e1]' : 'w-12 h-12 rounded-full border-2 text-black'}`} src={`${user ? user.photoURL : '/user.png'}`} alt="User"/>
+                    <Link to='/profile'>
+                        <img className={`mr-1 ${user ? 'w-12 h-12 rounded-full text-center border-2 text-[#b413e1]' : 'w-12 h-12 rounded-full border-2 text-black'}`} src={`${user ? user.photoURL : '/user.png'}`} alt="User" />
+                    </Link>
                     <div>
-                    {
-                        user ? <Link to='/login'><a onClick={handleLogout} className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut /> Logout</a></Link> : <Link to='/login'><a className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""> <TbLogin2 />Login</a></Link>
-                    }
-                </div>
+                        {
+                            user ? <Link to='/login'><a onClick={handleLogout} className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""><BiLogOut /> Logout</a></Link> : <Link to='/login'><a className="btn text-white bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]" href=""> <TbLogin2 />Login</a></Link>
+                        }
+                    </div>
                 </div>
 
             </div>
             <div className=' mt-2 text-center font-bold text-2xl text-[#b413e1] '>
-                   {user? user.name : ''}
-                </div>
+                {user ? user.name : ''}
+            </div>
         </div>
     );
 };

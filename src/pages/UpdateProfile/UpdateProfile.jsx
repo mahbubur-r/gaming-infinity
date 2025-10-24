@@ -15,7 +15,7 @@ const UpdateProfile = () => {
     modifyUser(name, photoURL)
       .then(() => {
         toast.success("Profile updated successfully!");
-        navigate("/my-profile");
+        navigate("/profile");
       })
       .catch((error) => {
         console.error(error);
