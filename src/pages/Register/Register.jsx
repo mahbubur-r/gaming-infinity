@@ -79,12 +79,12 @@ const Register = () => {
 
     }
     return (
-        <div>
+        <div className='mb-5'>
             <div className="hero">
                 <div className="hero-content flex-col">
                     <div className="text-center">
                         <h1 className="text-5xl font-bold">Register Now!</h1>
-                        <p className="py-6 text-center">
+                        <p className="py-6 text-gray-600 text-center">
                             Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
                             quasi. In deleniti eaque aut repudiandae et a id nisi.
                         </p>

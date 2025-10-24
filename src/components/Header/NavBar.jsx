@@ -50,9 +50,9 @@ const NavBar = () => {
                     </div>
                     <div className='flex justify-between items-center md:ml-10'>
                         <Link to='/'>
-                            <img className='h-[50px] w-[50px] rounded-full mr-2' src="/logo.png" alt="" />
+                            <img className='h-[50px] w-[50px] rounded-full mr-2' src="/logo.png" alt="Logo" />
                         </Link>
-                        <p className="font-bold md:ml-2 text-2xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
+                        <p className="font-bold ml-2 md:ml-2 md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-[#b413e1] to-[#8a0cb0]">Gaming Infinity</p>
                     </div>
 
                 </div>

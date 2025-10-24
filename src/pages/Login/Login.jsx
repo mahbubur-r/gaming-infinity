@@ -73,7 +73,7 @@ const Login = () => {
 
 
     return (
-        <div className="hero pt-20 max-h-screen">
+        <div className="hero mb-5 pt-20 max-h-screen">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
                 <div className="text-center">
                     <h1 className="text-5xl pt-10 font-bold">Login Now!</h1>
