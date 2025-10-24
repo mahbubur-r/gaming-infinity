@@ -38,12 +38,10 @@ export const router = createBrowserRouter([
         element: <PrivateRoute> <InstalledApps></InstalledApps> </PrivateRoute>,
         loader: () => fetch('/appsData.json'),
         hydrateFallbackElement: <Loading></Loading>,
-        // Component: InstalledApps
       },
       {
         path: '/appDetails/:id',
         element: <PrivateRoute> <AppDetails></AppDetails> </PrivateRoute>,
-        // Component: AppDetails,
         loader: () => fetch('/appsData.json'),
         hydrateFallbackElement: <Loading></Loading>,
         

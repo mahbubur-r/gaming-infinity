@@ -26,7 +26,7 @@ const Banner = () => {
                         initial={{ opacity: 0, y: -50 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 2 }}
-                        className="text-5xl md:text-7xl font-bold mt-5">
+                        className="text-5xl md:text-7xl font-bold md:mt-5">
                         Powering{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ffcc00] to-[#ff00e4]">
                             Gaming

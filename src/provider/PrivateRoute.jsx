@@ -6,9 +6,6 @@ import Loading from '../pages/Loading/Loading';
 const PrivateRoute = ({ children }) => {
     const { user, loading } = use(AuthContext)
     const location = useLocation();
-    // console.log(location);
-    
-    // console.log(user, user);
     if (loading) {
         return <Loading></Loading>
     }
@@ -18,9 +15,7 @@ const PrivateRoute = ({ children }) => {
         return children;
     }
     // else navigate login
-    return <Navigate state={location.pathname} to='/login'></Navigate>
-
-    
+    return <Navigate state={location.pathname} to='/login'></Navigate>   
 };
 
 export default PrivateRoute;

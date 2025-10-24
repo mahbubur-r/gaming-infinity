@@ -12,7 +12,6 @@ const InstalledApps = () => {
     // 2....
     const [sort, setSort] = useState("");
 
-
     const handleUninstall = (id) => {
         removeFromStoreDb(id); // remove from localStorage
         setInstalledList(prev => prev.filter(app => app.id !== id)); // remove from UI
@@ -22,7 +21,6 @@ const InstalledApps = () => {
             draggable: true
         });
     };
-
 
     // using this we called data from routes loader
     const data = useLoaderData();

@@ -11,7 +11,6 @@ const Footer = () => {
                     <p className="text-lg text-gray-300 mb-8">
                         Join our newsletter for exclusive game launches, tips &amp; insider updates.
                     </p>
-                    {/* <form className="sm:flex sm:justify-center" onSubmit={handleSubscribe}> */}
                     <form className="sm:flex sm:justify-center">
                         <input
                             type="email"
@@ -37,7 +36,7 @@ const Footer = () => {
                 <div className=' flex justify-between md:ml-10 items-center'>
                     <div className='flex justify-between items-center ml-2 md:ml-10'>
                         <img className='h-[40px] w-[40px] rounded-full' src="/logo.png" alt="" />
-                        <p className=" ml-3 font-bold text-xl text-white">Your Games</p>
+                        <p className=" ml-3 font-bold text-xl text-white">Gaming Infinity Soluation</p>
                     </div>
 
                     <div className='footer-card items-center md:w-[170px] mr-2 mt-3 md:mt-10'>

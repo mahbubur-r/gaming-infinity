@@ -6,7 +6,6 @@ const MyProfile = () => {
     const { user} = use(AuthContext);
     return (
         <div className="max-w-md mx-auto mt-10 bg-white p-6 rounded-xl shadow-md text-center mb-5">
-            {/* <img className={`mr-1 ${user ? 'w-12 h-12 rounded-full text-center border-2 text-[#b413e1]' : 'w-12 h-12 rounded-full border-2 text-black'}`} src={`${user ? user.photoURL : '/user.png'}`} alt="User" /> */}
             <img
                 src={`${user ? user.photoURL : '/user.png'}`}
                 alt="My Photo"

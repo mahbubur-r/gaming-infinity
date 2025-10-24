@@ -3,9 +3,6 @@ import React, {} from 'react';
 import { Link } from "react-router";
 
 const OurApp = ({ singleAppData }) => {
-    // const appData = use()
-    // console.log(appData);
-    // console.log(singleAppData);
     const { id, image, title, description, downloads, ratingAvg } = singleAppData
 
     return (

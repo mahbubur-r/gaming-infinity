@@ -7,8 +7,6 @@ const Home = () => {
     // Received data from routes loader
     const appsData = useLoaderData();
     // console.log(appsData);
-
-    
     return (
         <div>
             <title>Gaming Infinity-Home</title>

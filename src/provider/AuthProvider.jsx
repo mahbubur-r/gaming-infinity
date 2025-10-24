@@ -2,10 +2,6 @@ import React, { createContext, useEffect, useState } from 'react';
 import { app } from '../firebase/firebase.config';
 export const AuthContext = createContext();
 import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
-// import UpdateProfile from '../pages/UpdateProfile/UpdateProfile';
-
-
-
 
 // Initialize Firebase Authentication and get a reference to the service
 const auth = getAuth(app);
